@@ -1,0 +1,14 @@
+// finding the smallest and largest element
+n = int(input())
+a = list(map(int, input().split()))
+
+mx = mn = a[0]
+
+for x in a:
+    if mx > x:
+        mx = x
+    elif mn < x:
+        mn = x
+
+print(mx)
+print(mn)
